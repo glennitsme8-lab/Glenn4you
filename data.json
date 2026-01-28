@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Auto Farm Blox Fruit",
+    "thumb": "https://img.youtube.com/vi/dQw4w9WgXcQ/mqdefault.jpg",
+    "date": "28 Januari 2026",
+    "content": "loadstring(game:HttpGet('https://raw.githubusercontent.com/script/main.lua'))()"
+  },
+  {
+    "title": "Script Terbang",
+    "thumb": "https://via.placeholder.com/640x360/0f172a/3b82f6?text=Fly+Script",
+    "date": "27 Januari 2026",
+    "content": "print('Ini script terbang')"
+  }
+]
